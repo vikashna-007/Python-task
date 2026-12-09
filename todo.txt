@@ -1,0 +1,4 @@
+Complete Python exercises
+Practice SQL
+Revise college notes
+Learn Git and GitHub
